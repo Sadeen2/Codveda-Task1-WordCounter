@@ -1,0 +1,9 @@
+File: sample.txt
+Total words : 31
+Unique words: 27
+Top 5 words:
+  python: 2
+  is: 2
+  and: 2
+  progress: 2
+  a: 1
